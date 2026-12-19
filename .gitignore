@@ -1,0 +1,11 @@
+**/target/
+**/node_modules/
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/test-results/
+**/playwright-report/
+**/reports/*
+*.db
+*.log
+.env
